@@ -586,6 +586,25 @@ agentic-governance-intelligence-platform/
   requirements.txt
 ```
 
+## Lineage
+
+AGIP grew out of several smaller prototypes built between March and May 2026. The earlier ones are archived and kept for reference.
+
+| When | Repository | What it tried | Where it went |
+| --- | --- | --- | --- |
+| Mar 2026 | [automation-control-plane](https://github.com/danieloza/automation-control-plane) | Approval and policy decisions for multi-tenant workflows | agent-control-plane |
+| Mar 2026 | [agent-runtime-control-tower](https://github.com/danieloza/agent-runtime-control-tower) | Approval routing, incidents, runtime state | agent-control-plane |
+| Mar 2026 | [llm-incident-review-console](https://github.com/danieloza/llm-incident-review-console) | Incident timelines and replay previews | agent-control-plane |
+| Mar 2026 | [agent-regression-lab](https://github.com/danieloza/agent-regression-lab) | Scenario registry, run diffs, safe replay | agent-control-plane, AGIP regression module |
+| Mar 2026 | [agent-runtime-visualizer](https://github.com/danieloza/agent-runtime-visualizer) | Operator cockpit, run notes, replay diffs | agent-control-plane |
+| Apr 2026 | [agent-control-plane](https://github.com/danieloza/agent-control-plane) | One control plane for runs, approvals, incidents and replay | AGIP |
+| May 2026 | [agent-governance-gateway](https://github.com/danieloza/agent-governance-gateway) | Scoped credentials, policy checks, PII redaction | AGIP (same code, extended) |
+
+Two separate projects sit next to this line:
+
+- [mcp-security-gateway](https://github.com/danieloza/mcp-security-gateway) takes the enforcement idea to the MCP tool-call boundary. It pins tool manifests, binds approvals to the exact payload and records tamper-evident evidence.
+- [regulated-ai-agent-platform](https://github.com/danieloza/regulated-ai-agent-platform) (June 2026) is a later, larger platform with safe RAG, scoped tools, approvals, audit logs, rate limits, and Docker and Kubernetes deployment.
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
