@@ -5,8 +5,7 @@
 [![SQLAlchemy](https://img.shields.io/badge/SQLALCHEMY-D71F00?style=for-the-badge)](https://www.sqlalchemy.org/)
 [![Scoped JWT](https://img.shields.io/badge/SCOPED_JWT-111827?style=for-the-badge)](#product-thesis)
 [![MCP Security](https://img.shields.io/badge/MCP_SECURITY-6D28D9?style=for-the-badge)](#platform-modules)
-[![Audit Ready](https://img.shields.io/badge/AUDIT_READY-0F766E?style=for-the-badge)](#auditability-and-graph-traceability)
-[![CI](https://img.shields.io/badge/CI-passing-16A34A?style=for-the-badge)](.github/workflows/ci.yml)
+[![CI](https://github.com/danieloza/agentic-governance-intelligence-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/danieloza/agentic-governance-intelligence-platform/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/LICENSE-MIT-0F172A?style=for-the-badge)](LICENSE)
 
 **AGIP is a local-first AI governance platform for autonomous agents, providing scoped access, policy simulation, approvals, audit logs, redaction, incidents, regression testing, observability, inference readiness and enterprise governance layers before agents touch business systems.**
